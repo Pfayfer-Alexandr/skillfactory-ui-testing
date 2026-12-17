@@ -1,0 +1,6 @@
+/target/
+/.local/
+/.idea/
+/.vscode/
+*.iml
+*.apk
